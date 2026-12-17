@@ -1,5 +1,5 @@
 ## Hi there 👋
-# 💫 About Me:
+#  About Me:
 ## 👨‍💻 About Me<br><br>- 🔭 I'm currently working on **Full Stack Development and real-world software projects**.<br>- 🤝 I'm interested in collaborating on **Web Development, IoT, and Open-Source Projects**.<br>- 🌱 I'm currently learning **MERN Stack, Embedded Systems, IoT, and AI/ML**.<br>- 💡 I'm passionate about building practical solutions that combine **Software and Hardware**.<br>- 💬 Ask me about **HTML, CSS, JavaScript, React, Node.js, Python, and Embedded Systems**.<br>- 🎯 My goal is to become a skilled **Full Stack Developer and Embedded Systems Engineer**.<br>- ⚡ Fun fact: I enjoy exploring new technologies and turning ideas into working projects.
 
 
